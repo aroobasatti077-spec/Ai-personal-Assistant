@@ -18,7 +18,7 @@ Webhook -> AI Assistant (Gemini) -> Respond to Webhook
 
 ## 💬 Real Output
 
-![Real Chat](output.png)
+![Real Chat](output.PNG)
 
 ## 🚀 How to Run
 ```bash
