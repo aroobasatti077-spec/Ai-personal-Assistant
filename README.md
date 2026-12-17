@@ -1,5 +1,7 @@
 # 🤖 AI Personal Assistant
 
+![Arooba AI](assistant.png)
+
 My personal AI Assistant built with Python, FastAPI, n8n and Google Gemini.
 It chats in Roman Urdu and English.
 
@@ -13,6 +15,10 @@ It chats in Roman Urdu and English.
 Webhook -> AI Assistant (Gemini) -> Respond to Webhook
 
 ![n8n Flow](n8n-flow.PNG)
+
+## 💬 Real Output
+
+![Real Chat](output.png)
 
 ## 🚀 How to Run
 ```bash
